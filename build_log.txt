@@ -1,0 +1,31 @@
+
+> bancosbetel@0.0.0 prebuild
+> node scripts/sync_deploy.js
+
+🚀 Iniciando sincronização total para deploy...
+📸 Copiando imagens de uploads para a pasta pública...
+✅ 214 imagens copiadas.
+📦 Exportando banco de dados para data.js...
+✅ 37 produtos sincronizados.
+✨ Tudo pronto para o deploy na Netlify!
+
+> bancosbetel@0.0.0 build
+> vite build
+
+file:///C:/Users/henri/OneDrive/%C3%81rea%20de%20Trabalho/bancosbetel/node_modules/vite/dist/node/chunks/node.js:1
+nosso import { a as __toCommonJS, i as __require, n as __esmMin, o as __toESM, r as __exportAll, t as __commonJSMin } from "./chunk.js";
+      ^^^^^^
+
+SyntaxError: Unexpected token 'import'
+    at compileSourceTextModule (node:internal/modules/esm/utils:318:16)
+    at ModuleLoader.moduleStrategy (node:internal/modules/esm/translators:99:18)
+    at #translate (node:internal/modules/esm/loader:473:20)
+    at afterLoad (node:internal/modules/esm/loader:529:29)
+    at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:534:12)
+    at #getOrCreateModuleJobAfterResolve (node:internal/modules/esm/loader:577:36)
+    at afterResolve (node:internal/modules/esm/loader:625:52)
+    at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:631:12)
+    at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33)
+    at ModuleJob.link (node:internal/modules/esm/module_job:245:17)
+
+Node.js v24.14.1
